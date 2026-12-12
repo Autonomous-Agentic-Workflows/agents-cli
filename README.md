@@ -1,3 +1,5 @@
+> Imported copy of [google/agents-cli](https://github.com/google/agents-cli) by google, kept for reference.
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/google/agents-cli/main/docs/src/assets/logo_sm.png" alt="agents-cli logo" width="120" />
   <h1><code>agents-cli</code></h1>

@@ -1,3 +1,9 @@
+> Imported copy of [google/agents-cli](https://github.com/google/agents-cli) by google, kept for reference.
+
+> Fork maintained by Conor Gomes / 208 Fence and Gate LLC.
+
+License: Apache-2.0, see LICENSE.
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/google/agents-cli/main/docs/src/assets/logo_sm.png" alt="agents-cli logo" width="120" />
   <h1><code>agents-cli</code></h1>
